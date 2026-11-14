@@ -1,9 +1,9 @@
 export const customFlowerPriceSource = {
   workbookUrl: 'https://docs.google.com/spreadsheets/d/1dq_lMoO1k5rYt9hfk79GVn2F1P2dDFIi6eE2OtoaTMs/edit?usp=drivesdk',
   sheetName: 'Bloomfield Retail price list',
-  extractedAt: '2026-09-18',
+  extractedAt: '2026-11-14',
   portHarcourtSource: {
-    extractedAt: '2026-09-18',
+    extractedAt: '2026-11-14',
     detail:
       'PH retail prices are loaded from the Port Harcourt Prices column on the Bloomfield Retail price list tab. Blank PH cells are left without a portHarcourt entry so the app falls back visibly.',
   },
@@ -205,9 +205,9 @@ export const customFlowerPrices = [
     category: 'flower',
     pricingType: 'fixed',
     source: 'Bloomfield Retail price list row 17.',
-    sourceDetail: 'Gerbera, Lagos ₦5,000. Abuja and PH blank in sheet.',
+    sourceDetail: 'Gerbera, Lagos ₦7,000. Abuja and PH blank in sheet.',
     prices: {
-      lagos: { type: 'fixed', amount: 5000 },
+      lagos: { type: 'fixed', amount: 7000 },
     },
   },
   {

@@ -1,9 +1,9 @@
 export const customFlowerWholesalePriceSource = {
   workbookUrl: 'https://docs.google.com/spreadsheets/d/1dq_lMoO1k5rYt9hfk79GVn2F1P2dDFIi6eE2OtoaTMs/edit?usp=drivesdk',
   sheetName: 'Bloomfield Wholesale price list',
-  extractedAt: '2026-09-18',
+  extractedAt: '2026-11-14',
   portHarcourtSource: {
-    extractedAt: '2026-09-18',
+    extractedAt: '2026-11-14',
     detail:
       'PH wholesale prices are loaded from the Port Harcourt Prices column on the Bloomfield Wholesale price list tab. Blank PH cells are left without a portHarcourt entry so the app falls back visibly.',
   },
@@ -285,8 +285,9 @@ export const customFlowerWholesalePrices = [
     category: 'balloon',
     pricingType: 'fixed',
     source: 'Bloomfield wholesale price list row 20.',
-    sourceDetail: 'Balloons (Regular with helium), Abuja ₦6,000. Lagos and PH blank in sheet.',
+    sourceDetail: 'Balloons (Regular with helium), Lagos ₦5,000, Abuja ₦6,000. PH blank in sheet.',
     prices: {
+      lagos: { type: 'fixed', amount: 5000 },
       abuja: { type: 'fixed', amount: 6000 },
     },
   },
@@ -298,8 +299,9 @@ export const customFlowerWholesalePrices = [
     category: 'balloon',
     pricingType: 'fixed',
     source: 'Bloomfield wholesale price list row 21.',
-    sourceDetail: 'Balloons (Helium filled), Abuja ₦15,000. Lagos and PH blank in sheet.',
+    sourceDetail: 'Balloons (Helium filled), Lagos ₦10,000, Abuja ₦15,000. PH blank in sheet.',
     prices: {
+      lagos: { type: 'fixed', amount: 10000 },
       abuja: { type: 'fixed', amount: 15000 },
     },
   },
