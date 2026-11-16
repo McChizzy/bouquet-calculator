@@ -5,29 +5,48 @@ import { stemCategories, unmatchedCategories, wraps, PLACEHOLDER_WRAP_FEE } from
 
 const { cities } = pricingCatalog
 
-// Fixed pivot point (fraction of the preview container) where every stem's
-// own `stemBase` anchor gets aligned to, then fanned out by rotation. This
-// is the "Classic" wrapped-teardrop shape — the one shape your existing
-// catalog photos already use.
-const PIVOT = { x: 0.5, y: 0.8 }
-const STEM_DISPLAY_WIDTH = 130
-const MAX_FAN_SPREAD_DEG = 55
+const STEM_DISPLAY_WIDTH = 95
+const GOLDEN_ANGLE_DEG = 137.50776
+// All these stem cutouts are "2:3 portrait, isolated upright flower, head at
+// top" (see builder-data/generation-prompts.json) — this is where the bloom
+// sits within that frame, used as the point we land inside each wrap's
+// bloomZone, rather than the stem's cut-end (`stemBase`), which is what was
+// bunching everything up at the tie point before.
+const HEAD_Y_FRACTION = 0.14
 
-function PreviewStem({ stem, index, total, wobbleSeed }) {
+// Deterministic jitter so repeat instances of the same stem don't render
+// perfectly identical, without needing real randomness (keeps re-renders stable).
+function seededJitter(seed, scale) {
+  const x = Math.sin(seed * 12.9898) * 43758.5453
+  return ((x - Math.floor(x)) * 2 - 1) * scale
+}
+
+function PreviewStem({ stem, index, total, bloomZone }) {
   const aspect = stem.height / stem.width
   const width = STEM_DISPLAY_WIDTH
   const height = width * aspect
 
-  const t = total <= 1 ? 0.5 : index / (total - 1)
-  const angle = (t - 0.5) * 2 * MAX_FAN_SPREAD_DEG
-  // Small deterministic jitter per instance so repeated stems of the same
-  // type don't render perfectly stacked.
-  const jitter = ((wobbleSeed * 37) % 10) - 5
+  // Vogel/sunflower spiral: starts at the zone center and spirals outward as
+  // more stems are added, instead of a flat side-to-side fan. This is what
+  // makes the cluster fill the wrap's mouth and reshape itself with count.
+  const radiusFraction = total <= 1 ? 0 : Math.sqrt((index + 0.5) / total)
+  const angle = index * GOLDEN_ANGLE_DEG
 
-  const pivotXpx = `calc(${PIVOT.x * 100}% + ${jitter}px)`
-  const pivotYpx = `${PIVOT.y * 100}%`
-  const left = `calc(${pivotXpx} - ${stem.stemBase[0] * width}px)`
-  const top = `calc(${pivotYpx} - ${stem.stemBase[1] * height}px)`
+  const jitterX = seededJitter(index + 1, 0.025)
+  const jitterY = seededJitter(index + 7, 0.02)
+
+  const headXFraction = bloomZone.cx + bloomZone.rx * radiusFraction * Math.cos((angle * Math.PI) / 180) + jitterX
+  const headYFraction = bloomZone.cy + bloomZone.ry * radiusFraction * Math.sin((angle * Math.PI) / 180) + jitterY
+
+  const headXOnStem = stem.stemBase[0]
+  const rotation = seededJitter(index + 3, 10)
+
+  const left = `calc(${headXFraction * 100}% - ${headXOnStem * width}px)`
+  const top = `calc(${headYFraction * 100}% - ${HEAD_Y_FRACTION * height}px)`
+
+  // Stems nearer the center of the cluster render in front, like a real
+  // hand-tied bouquet where the center blooms sit proud of the outer ring.
+  const zIndex = 10 + Math.round((1 - radiusFraction) * 40)
 
   return (
     <img
@@ -39,9 +58,9 @@ function PreviewStem({ stem, index, total, wobbleSeed }) {
         top,
         width,
         height,
-        transformOrigin: `${stem.stemBase[0] * 100}% ${stem.stemBase[1] * 100}%`,
-        transform: `rotate(${angle}deg)`,
-        zIndex: 10 + index,
+        transformOrigin: `${headXOnStem * 100}% ${HEAD_Y_FRACTION * 100}%`,
+        transform: `rotate(${rotation}deg)`,
+        zIndex,
       }}
     />
   )
@@ -117,77 +136,83 @@ export function Builder() {
         </label>
       </header>
 
-      <section className="builder-preview-card">
-        <div className="builder-preview-canvas">
-          <img src={wrap.image} alt={wrap.label} className="builder-wrap-image" />
-          {placedStems.map((p, i) => (
-            <PreviewStem
-              key={p.instanceKey}
-              stem={p.stem}
-              index={i}
-              total={totalStemCount}
-              wobbleSeed={i}
-            />
-          ))}
-        </div>
-      </section>
-
-      <nav className="builder-tabs">
-        {stemCategories.map((c) => (
-          <button
-            key={c.name}
-            className={c.name === activeCategory ? 'active' : ''}
-            onClick={() => setActiveCategory(c.name)}
-          >
-            {c.name}
-          </button>
-        ))}
-      </nav>
-
-      <section className="builder-stem-grid">
-        {category?.stems.map((stem) => {
-          const { unitPrice } = resolveUnitPrice({ item: category.priceItem, city })
-          const count = stemCounts[stem.id] ?? 0
-          return (
-            <div key={stem.id} className="builder-stem-card">
-              <img src={stem.image} alt={stem.label} />
-              <strong>{stem.label}</strong>
-              <span className="muted">{formatCurrency(unitPrice)} / stem</span>
-              <div className="builder-stepper">
-                <button onClick={() => updateCount(stem.id, -1)} disabled={count === 0}>−</button>
-                <span>{count}</span>
-                <button onClick={() => updateCount(stem.id, 1)}>+</button>
-              </div>
+      <div className="builder-layout">
+        <div className="builder-preview-column">
+          <section className="builder-preview-card">
+            <div className="builder-preview-canvas">
+              <img src={wrap.image} alt={wrap.label} className="builder-wrap-image" />
+              {placedStems.map((p, i) => (
+                <PreviewStem
+                  key={p.instanceKey}
+                  stem={p.stem}
+                  index={i}
+                  total={totalStemCount}
+                  bloomZone={wrap.bloomZone}
+                />
+              ))}
             </div>
-          )
-        })}
-      </section>
+          </section>
 
-      <section className="builder-wrap-section">
-        <h2>Wrapping</h2>
-        <div className="builder-wrap-grid">
-          {wraps.map((w) => (
-            <button
-              key={w.id}
-              className={`builder-wrap-option ${w.id === wrapId ? 'active' : ''}`}
-              onClick={() => setWrapId(w.id)}
-            >
-              <img src={w.image} alt={w.label} />
-              <span>{w.label}</span>
-            </button>
-          ))}
+          <section className="builder-wrap-section">
+            <h2>Wrapping</h2>
+            <div className="builder-wrap-grid">
+              {wraps.map((w) => (
+                <button
+                  key={w.id}
+                  className={`builder-wrap-option ${w.id === wrapId ? 'active' : ''}`}
+                  onClick={() => setWrapId(w.id)}
+                >
+                  <img src={w.image} alt={w.label} />
+                  <span>{w.label}</span>
+                </button>
+              ))}
+            </div>
+            <p className="muted small">
+              Wrap pricing isn't set yet — every wrap uses a placeholder {formatCurrency(PLACEHOLDER_WRAP_FEE)} fee until real prices are supplied.
+            </p>
+          </section>
         </div>
-        <p className="muted small">
-          Wrap pricing isn't set yet — every wrap uses a placeholder {formatCurrency(PLACEHOLDER_WRAP_FEE)} fee until real prices are supplied.
-        </p>
-      </section>
 
-      {unmatchedCategories.length > 0 && (
-        <details className="builder-unmatched">
-          <summary>{unmatchedCategories.length} flower types in the asset pack have no price yet (click to see)</summary>
-          <p className="muted small">{unmatchedCategories.join(', ')}</p>
-        </details>
-      )}
+        <div className="builder-picker-column">
+          <nav className="builder-tabs">
+            {stemCategories.map((c) => (
+              <button
+                key={c.name}
+                className={c.name === activeCategory ? 'active' : ''}
+                onClick={() => setActiveCategory(c.name)}
+              >
+                {c.name}
+              </button>
+            ))}
+          </nav>
+
+          <section className="builder-stem-grid">
+            {category?.stems.map((stem) => {
+              const { unitPrice } = resolveUnitPrice({ item: category.priceItem, city })
+              const count = stemCounts[stem.id] ?? 0
+              return (
+                <div key={stem.id} className="builder-stem-card">
+                  <img src={stem.image} alt={stem.label} />
+                  <strong>{stem.label}</strong>
+                  <span className="muted">{formatCurrency(unitPrice)} / stem</span>
+                  <div className="builder-stepper">
+                    <button onClick={() => updateCount(stem.id, -1)} disabled={count === 0}>−</button>
+                    <span>{count}</span>
+                    <button onClick={() => updateCount(stem.id, 1)}>+</button>
+                  </div>
+                </div>
+              )
+            })}
+          </section>
+
+          {unmatchedCategories.length > 0 && (
+            <details className="builder-unmatched">
+              <summary>{unmatchedCategories.length} flower types in the asset pack have no price yet (click to see)</summary>
+              <p className="muted small">{unmatchedCategories.join(', ')}</p>
+            </details>
+          )}
+        </div>
+      </div>
 
       <footer className="builder-footer">
         <span>{totalStemCount} {totalStemCount === 1 ? 'stem' : 'stems'}</span>
