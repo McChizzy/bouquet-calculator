@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Roses",
+    "stemAssets": [
+      "rose-red",
+      "rose-pink",
+      "rose-white",
+      "rose-yellow",
+      "rose-peach",
+      "rose-bicolor"
+    ]
+  },
+  {
+    "name": "EVERED",
+    "stemAssets": [
+      "evered"
+    ]
+  },
+  {
+    "name": "Spray Roses",
+    "stemAssets": [
+      "spray-rose",
+      "spray-rose-bicolor",
+      "spray-rose-orange",
+      "spray-rose-white",
+      "spray-rose-red",
+      "spray-rose-yellow"
+    ]
+  },
+  {
+    "name": "Gypsophila",
+    "stemAssets": [
+      "gypsophila",
+      "gypsophila-pink"
+    ]
+  },
+  {
+    "name": "Carnations",
+    "stemAssets": [
+      "carnation",
+      "carnation-white",
+      "carnation-red",
+      "carnation-bicolor",
+      "carnation-purple",
+      "carnation-yellow"
+    ]
+  },
+  {
+    "name": "Chrysanthemums",
+    "stemAssets": [
+      "chrysanthemum-lavender",
+      "chrysanthemum-plum",
+      "chrysanthemum-pink",
+      "chrysanthemum-white",
+      "chrysanthemum-yellow",
+      "chrysanthemum-green"
+    ]
+  },
+  {
+    "name": "Oriental Lilies",
+    "stemAssets": [
+      "lily-white",
+      "oriental-lily",
+      "oriental-lily-bicolor"
+    ]
+  },
+  {
+    "name": "Asiatic Lilies",
+    "stemAssets": [
+      "asiatic-lily",
+      "asiatic-lily-yellow",
+      "asiatic-lily-pink",
+      "asiatic-lily-white"
+    ]
+  },
+  {
+    "name": "Leather Leaf",
+    "stemAssets": [
+      "leather-leaf"
+    ]
+  },
+  {
+    "name": "Eucalyptus",
+    "stemAssets": [
+      "eucalyptus"
+    ]
+  },
+  {
+    "name": "Ruscus",
+    "stemAssets": [
+      "ruscus"
+    ]
+  },
+  {
+    "name": "Eryngium",
+    "stemAssets": [
+      "eryngium"
+    ]
+  },
+  {
+    "name": "Hypericum",
+    "stemAssets": [
+      "hypericum",
+      "hypericum-green"
+    ]
+  },
+  {
+    "name": "Hydrangeas",
+    "stemAssets": [
+      "hydrangea",
+      "hydrangea-white",
+      "hydrangea-blue",
+      "hydrangea-pink",
+      "hydrangea-green"
+    ]
+  },
+  {
+    "name": "Solidago",
+    "stemAssets": [
+      "solidago"
+    ]
+  },
+  {
+    "name": "Alstroemeria",
+    "stemAssets": [
+      "alstroemeria",
+      "alstroemeria-white",
+      "alstroemeria-yellow",
+      "alstroemeria-red"
+    ]
+  },
+  {
+    "name": "Statice",
+    "stemAssets": [
+      "statice",
+      "statice-white"
+    ]
+  },
+  {
+    "name": "Veronica",
+    "stemAssets": [
+      "veronica",
+      "veronica-pink",
+      "veronica-white"
+    ]
+  },
+  {
+    "name": "Delphinium",
+    "stemAssets": [
+      "delphinium",
+      "delphinium-white",
+      "delphinium-lavender"
+    ]
+  },
+  {
+    "name": "Garden Roses",
+    "stemAssets": [
+      "garden-rose",
+      "garden-rose-white",
+      "garden-rose-peach"
+    ]
+  },
+  {
+    "name": "Garden Spray Roses",
+    "stemAssets": [
+      "garden-spray-rose",
+      "garden-spray-rose-white"
+    ]
+  },
+  {
+    "name": "Julieta Sented Roses",
+    "stemAssets": [
+      "julieta-scented-rose"
+    ]
+  },
+  {
+    "name": "David Austin Roses",
+    "stemAssets": [
+      "david-austin-rose"
+    ]
+  },
+  {
+    "name": "Gerbera",
+    "stemAssets": [
+      "gerbera",
+      "gerbera-pink",
+      "gerbera-yellow",
+      "gerbera-orange",
+      "gerbera-red"
+    ]
+  },
+  {
+    "name": "Sunflower",
+    "stemAssets": [
+      "sunflower"
+    ]
+  },
+  {
+    "name": "Lepidium",
+    "stemAssets": [
+      "lepidium"
+    ]
+  },
+  {
+    "name": "Limonium",
+    "stemAssets": [
+      "limonium",
+      "limonium-pink"
+    ]
+  },
+  {
+    "name": "Lisianthus",
+    "stemAssets": [
+      "lisianthus",
+      "lisianthus-pink",
+      "lisianthus-purple",
+      "lisianthus-bicolor"
+    ]
+  },
+  {
+    "name": "Rosemary",
+    "stemAssets": [
+      "rosemary"
+    ]
+  },
+  {
+    "name": "Orchids",
+    "stemAssets": [
+      "orchid",
+      "orchid-purple",
+      "orchid-pink"
+    ]
+  },
+  {
+    "name": "Ammi Visnaga",
+    "stemAssets": [
+      "ammi-visnaga"
+    ]
+  }
+]

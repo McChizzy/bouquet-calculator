@@ -1,0 +1,1913 @@
+[
+  {
+    "id": "rose-red",
+    "source": "18150331111556840.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "Red rose",
+    "catalogItem": "Roses",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      89,
+      22,
+      404,
+      729
+    ],
+    "stemBase": [
+      0.4785,
+      0.9492
+    ],
+    "color": "red",
+    "file": "stems/rose-red.png"
+  },
+  {
+    "id": "rose-pink",
+    "label": "Pink rose",
+    "catalogItem": "Roses",
+    "source": "18112515535956683.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      80,
+      22,
+      418,
+      753
+    ],
+    "stemBase": [
+      0.4902,
+      0.9805
+    ],
+    "color": "pink",
+    "file": "stems/rose-pink.png"
+  },
+  {
+    "id": "rose-white",
+    "label": "White rose",
+    "catalogItem": "Roses",
+    "source": "18383661601238303.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      66,
+      31,
+      455,
+      755
+    ],
+    "stemBase": [
+      0.4707,
+      0.9831
+    ],
+    "color": "white",
+    "file": "stems/rose-white.png"
+  },
+  {
+    "id": "rose-yellow",
+    "label": "Yellow rose",
+    "catalogItem": "Roses",
+    "source": "18065799131754426.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      53,
+      25,
+      454,
+      750
+    ],
+    "stemBase": [
+      0.4795,
+      0.9766
+    ],
+    "color": "yellow",
+    "file": "stems/rose-yellow.png"
+  },
+  {
+    "id": "rose-peach",
+    "label": "Peach rose",
+    "catalogItem": "Roses",
+    "source": "https://bloomfieldflowers.ng/shop",
+    "color": "peach",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/rose-peach.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      94,
+      11,
+      393,
+      755
+    ],
+    "stemBase": [
+      0.4639,
+      0.9831
+    ]
+  },
+  {
+    "id": "rose-bicolor",
+    "label": "Bicolor rose",
+    "catalogItem": "Roses",
+    "source": "https://bloomfieldflowers.ng/shop",
+    "color": "bicolor",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/rose-bicolor.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      111,
+      2,
+      396,
+      764
+    ],
+    "stemBase": [
+      0.4922,
+      0.9948
+    ]
+  },
+  {
+    "id": "evered",
+    "label": "EVERED",
+    "catalogItem": "EVERED",
+    "source": "https://www.deruiter.com/product/ever-red",
+    "provenance": "generated representative based on horticultural references",
+    "status": "representative",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      66,
+      15,
+      442,
+      758
+    ],
+    "stemBase": [
+      0.4766,
+      0.987
+    ],
+    "color": "burgundy",
+    "file": "stems/evered.png"
+  },
+  {
+    "id": "spray-rose",
+    "label": "Blush spray rose",
+    "source": "18281107306291350.jpg",
+    "catalogItem": "Spray Roses",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      44,
+      28,
+      467,
+      749
+    ],
+    "stemBase": [
+      0.4814,
+      0.9753
+    ],
+    "color": "blush",
+    "file": "stems/spray-rose.png"
+  },
+  {
+    "id": "spray-rose-bicolor",
+    "label": "Bicolor spray rose",
+    "catalogItem": "Spray Roses",
+    "source": "18281107306291350.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      64,
+      38,
+      446,
+      755
+    ],
+    "stemBase": [
+      0.4902,
+      0.9831
+    ],
+    "color": "bicolor",
+    "file": "stems/spray-rose-bicolor.png"
+  },
+  {
+    "id": "spray-rose-orange",
+    "label": "Orange spray rose",
+    "catalogItem": "Spray Roses",
+    "source": "18281107306291350.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      41,
+      62,
+      465,
+      744
+    ],
+    "stemBase": [
+      0.4756,
+      0.9688
+    ],
+    "color": "orange",
+    "file": "stems/spray-rose-orange.png"
+  },
+  {
+    "id": "spray-rose-white",
+    "label": "White spray rose",
+    "catalogItem": "Spray Roses",
+    "source": "https://bloomfieldflowers.ng/shop",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/spray-rose-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      91,
+      24,
+      410,
+      753
+    ],
+    "stemBase": [
+      0.4883,
+      0.9805
+    ]
+  },
+  {
+    "id": "spray-rose-red",
+    "label": "Red spray rose",
+    "catalogItem": "Spray Roses",
+    "source": "https://bloomfieldflowers.ng/shop",
+    "color": "red",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/spray-rose-red.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      90,
+      9,
+      421,
+      757
+    ],
+    "stemBase": [
+      0.4854,
+      0.9857
+    ]
+  },
+  {
+    "id": "spray-rose-yellow",
+    "label": "Yellow spray rose",
+    "catalogItem": "Spray Roses",
+    "source": "https://bloomfieldflowers.ng/shop",
+    "color": "yellow",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/spray-rose-yellow.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      83,
+      40,
+      414,
+      752
+    ],
+    "stemBase": [
+      0.4912,
+      0.9792
+    ]
+  },
+  {
+    "id": "gypsophila",
+    "label": "White gypsophila",
+    "source": "18112515535956683.jpg",
+    "catalogItem": "Gypsophila",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      48,
+      11,
+      466,
+      757
+    ],
+    "stemBase": [
+      0.4834,
+      0.9857
+    ],
+    "color": "white",
+    "file": "stems/gypsophila.png"
+  },
+  {
+    "id": "gypsophila-pink",
+    "label": "Pink gypsophila",
+    "catalogItem": "Gypsophila",
+    "source": "18112515535956683.jpg",
+    "provenance": "generated color variant based on archive white gypsophila",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      56,
+      6,
+      453,
+      760
+    ],
+    "stemBase": [
+      0.4629,
+      0.9896
+    ],
+    "color": "pink",
+    "file": "stems/gypsophila-pink.png"
+  },
+  {
+    "id": "carnation",
+    "label": "Pink carnation",
+    "catalogItem": "Carnations",
+    "source": "https://plants.ces.ncsu.edu/plants/dianthus-caryophyllus/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      93,
+      15,
+      417,
+      757
+    ],
+    "stemBase": [
+      0.4844,
+      0.9857
+    ],
+    "color": "pink",
+    "file": "stems/carnation.png"
+  },
+  {
+    "id": "carnation-white",
+    "label": "White carnation",
+    "catalogItem": "Carnations",
+    "source": "https://florabundance.com/flower-varieties/carnations/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/carnation-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      106,
+      19,
+      385,
+      753
+    ],
+    "stemBase": [
+      0.4814,
+      0.9805
+    ]
+  },
+  {
+    "id": "carnation-red",
+    "label": "Red carnation",
+    "catalogItem": "Carnations",
+    "source": "https://florabundance.com/flower-varieties/carnations/",
+    "color": "red",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/carnation-red.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      101,
+      9,
+      409,
+      756
+    ],
+    "stemBase": [
+      0.4912,
+      0.9844
+    ]
+  },
+  {
+    "id": "carnation-bicolor",
+    "label": "Bicolor carnation",
+    "catalogItem": "Carnations",
+    "source": "https://florabundance.com/flower-varieties/carnations/",
+    "color": "bicolor",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/carnation-bicolor.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      99,
+      13,
+      407,
+      758
+    ],
+    "stemBase": [
+      0.4834,
+      0.987
+    ]
+  },
+  {
+    "id": "carnation-purple",
+    "label": "Purple carnation",
+    "catalogItem": "Carnations",
+    "source": "https://florabundance.com/flower-varieties/carnations/",
+    "color": "purple",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/carnation-purple.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      114,
+      7,
+      388,
+      760
+    ],
+    "stemBase": [
+      0.4873,
+      0.9896
+    ]
+  },
+  {
+    "id": "carnation-yellow",
+    "label": "Yellow carnation",
+    "catalogItem": "Carnations",
+    "source": "https://florabundance.com/flower-varieties/carnations/",
+    "color": "yellow",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/carnation-yellow.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      123,
+      16,
+      387,
+      758
+    ],
+    "stemBase": [
+      0.4844,
+      0.987
+    ]
+  },
+  {
+    "id": "chrysanthemum-lavender",
+    "source": "18618462967033883.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "Lavender chrysanthemum",
+    "catalogItem": "Chrysanthemums",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      108,
+      35,
+      404,
+      734
+    ],
+    "stemBase": [
+      0.4824,
+      0.9557
+    ],
+    "color": "lavender",
+    "file": "stems/chrysanthemum-lavender.png"
+  },
+  {
+    "id": "chrysanthemum-plum",
+    "source": "18618462967033883.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "Plum chrysanthemum",
+    "catalogItem": "Chrysanthemums",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      107,
+      26,
+      393,
+      737
+    ],
+    "stemBase": [
+      0.4785,
+      0.9596
+    ],
+    "color": "plum",
+    "file": "stems/chrysanthemum-plum.png"
+  },
+  {
+    "id": "chrysanthemum-pink",
+    "label": "Pink chrysanthemum",
+    "catalogItem": "Chrysanthemums",
+    "source": "18383661601238303.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      54,
+      14,
+      454,
+      758
+    ],
+    "stemBase": [
+      0.498,
+      0.987
+    ],
+    "color": "pink",
+    "file": "stems/chrysanthemum-pink.png"
+  },
+  {
+    "id": "chrysanthemum-white",
+    "label": "White chrysanthemum",
+    "catalogItem": "Chrysanthemums",
+    "source": "18500021428099337.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      67,
+      26,
+      441,
+      750
+    ],
+    "stemBase": [
+      0.4795,
+      0.9766
+    ],
+    "color": "white",
+    "file": "stems/chrysanthemum-white.png"
+  },
+  {
+    "id": "chrysanthemum-yellow",
+    "label": "Yellow chrysanthemum",
+    "catalogItem": "Chrysanthemums",
+    "source": "https://www.danzigeronline.com/",
+    "color": "yellow",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/chrysanthemum-yellow.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      76,
+      8,
+      419,
+      760
+    ],
+    "stemBase": [
+      0.4795,
+      0.9896
+    ]
+  },
+  {
+    "id": "chrysanthemum-green",
+    "label": "Green chrysanthemum",
+    "catalogItem": "Chrysanthemums",
+    "source": "https://www.danzigeronline.com/",
+    "color": "green",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/chrysanthemum-green.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      72,
+      13,
+      442,
+      759
+    ],
+    "stemBase": [
+      0.4746,
+      0.9883
+    ]
+  },
+  {
+    "id": "lily-white",
+    "source": "18112515535956683.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "White lily",
+    "catalogItem": "Oriental Lilies",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      56,
+      19,
+      453,
+      740
+    ],
+    "stemBase": [
+      0.4951,
+      0.9635
+    ],
+    "color": "white",
+    "file": "stems/lily-white.png"
+  },
+  {
+    "id": "oriental-lily",
+    "label": "Pink Oriental lily",
+    "source": "18143089285671536.jpg",
+    "catalogItem": "Oriental Lilies",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      39,
+      22,
+      480,
+      746
+    ],
+    "stemBase": [
+      0.4492,
+      0.9714
+    ],
+    "color": "pink",
+    "file": "stems/oriental-lily.png"
+  },
+  {
+    "id": "oriental-lily-bicolor",
+    "label": "Bicolor Oriental lily",
+    "catalogItem": "Oriental Lilies",
+    "source": "https://florabundance.com/flower-varieties/lilies/",
+    "color": "bicolor",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/oriental-lily-bicolor.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      44,
+      7,
+      470,
+      761
+    ],
+    "stemBase": [
+      0.4951,
+      0.9909
+    ]
+  },
+  {
+    "id": "asiatic-lily",
+    "label": "Orange Asiatic lily",
+    "catalogItem": "Asiatic Lilies",
+    "source": "https://florabundance.com/flowers/lily-asiatic-orange/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      35,
+      26,
+      458,
+      748
+    ],
+    "stemBase": [
+      0.4658,
+      0.974
+    ],
+    "color": "orange",
+    "file": "stems/asiatic-lily.png"
+  },
+  {
+    "id": "asiatic-lily-yellow",
+    "label": "Yellow Asiatic lily",
+    "catalogItem": "Asiatic Lilies",
+    "source": "https://florabundance.com/flower-varieties/lilies/",
+    "color": "yellow",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/asiatic-lily-yellow.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      76,
+      10,
+      434,
+      757
+    ],
+    "stemBase": [
+      0.4707,
+      0.9857
+    ]
+  },
+  {
+    "id": "asiatic-lily-pink",
+    "label": "Pink Asiatic lily",
+    "catalogItem": "Asiatic Lilies",
+    "source": "https://florabundance.com/flower-varieties/lilies/",
+    "color": "pink",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/asiatic-lily-pink.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      100,
+      8,
+      415,
+      759
+    ],
+    "stemBase": [
+      0.4717,
+      0.9883
+    ]
+  },
+  {
+    "id": "asiatic-lily-white",
+    "label": "White Asiatic lily",
+    "catalogItem": "Asiatic Lilies",
+    "source": "https://florabundance.com/flower-varieties/lilies/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/asiatic-lily-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      83,
+      5,
+      432,
+      762
+    ],
+    "stemBase": [
+      0.4834,
+      0.9922
+    ]
+  },
+  {
+    "id": "leather-leaf",
+    "label": "Leather Leaf",
+    "catalogItem": "Leather Leaf",
+    "source": "https://lynndaleferneries.com/services/fresh-cut-greens/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      22,
+      6,
+      488,
+      759
+    ],
+    "stemBase": [
+      0.4844,
+      0.9883
+    ],
+    "color": "green",
+    "file": "stems/leather-leaf.png"
+  },
+  {
+    "id": "eucalyptus",
+    "label": "Eucalyptus",
+    "source": "18123170020670039.jpg",
+    "catalogItem": "Eucalyptus",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      101,
+      20,
+      395,
+      752
+    ],
+    "stemBase": [
+      0.4727,
+      0.9792
+    ],
+    "color": "green",
+    "file": "stems/eucalyptus.png"
+  },
+  {
+    "id": "ruscus",
+    "label": "Ruscus",
+    "catalogItem": "Ruscus",
+    "source": "https://lynndaleferneries.com/services/fresh-cut-greens/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      90,
+      10,
+      407,
+      754
+    ],
+    "stemBase": [
+      0.4775,
+      0.9818
+    ],
+    "color": "green",
+    "file": "stems/ruscus.png"
+  },
+  {
+    "id": "eryngium",
+    "label": "Eryngium",
+    "catalogItem": "Eryngium",
+    "source": "https://www.jdlflowers.com/greens-and-fillers.html",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      26,
+      7,
+      489,
+      757
+    ],
+    "stemBase": [
+      0.4795,
+      0.9857
+    ],
+    "color": "blue",
+    "file": "stems/eryngium.png"
+  },
+  {
+    "id": "hypericum",
+    "label": "Hypericum",
+    "catalogItem": "Hypericum",
+    "source": "https://www.jdlflowers.com/greens-and-fillers.html",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      79,
+      11,
+      433,
+      756
+    ],
+    "stemBase": [
+      0.4873,
+      0.9844
+    ],
+    "color": "red",
+    "file": "stems/hypericum.png"
+  },
+  {
+    "id": "hypericum-green",
+    "label": "Green hypericum",
+    "catalogItem": "Hypericum",
+    "source": "https://www.jdlflowers.com/greens-and-fillers.html",
+    "color": "green",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/hypericum-green.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      81,
+      19,
+      404,
+      754
+    ],
+    "stemBase": [
+      0.5,
+      0.9818
+    ]
+  },
+  {
+    "id": "hydrangea",
+    "label": "Lavender hydrangea",
+    "source": "18618462967033883.jpg",
+    "catalogItem": "Hydrangeas",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      34,
+      32,
+      477,
+      749
+    ],
+    "stemBase": [
+      0.4785,
+      0.9753
+    ],
+    "color": "lavender",
+    "file": "stems/hydrangea.png"
+  },
+  {
+    "id": "hydrangea-white",
+    "label": "White hydrangea",
+    "catalogItem": "Hydrangeas",
+    "source": "18618462967033883.jpg",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      29,
+      33,
+      485,
+      747
+    ],
+    "stemBase": [
+      0.4775,
+      0.9727
+    ],
+    "color": "white",
+    "file": "stems/hydrangea-white.png"
+  },
+  {
+    "id": "hydrangea-blue",
+    "label": "Blue hydrangea",
+    "catalogItem": "Hydrangeas",
+    "source": "https://florabundance.com/flower-varieties/hydrangea/",
+    "color": "blue",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/hydrangea-blue.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      47,
+      3,
+      449,
+      757
+    ],
+    "stemBase": [
+      0.4912,
+      0.9857
+    ]
+  },
+  {
+    "id": "hydrangea-pink",
+    "label": "Pink hydrangea",
+    "catalogItem": "Hydrangeas",
+    "source": "https://florabundance.com/flower-varieties/hydrangea/",
+    "color": "pink",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/hydrangea-pink.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      41,
+      14,
+      450,
+      757
+    ],
+    "stemBase": [
+      0.4795,
+      0.9857
+    ]
+  },
+  {
+    "id": "hydrangea-green",
+    "label": "Green hydrangea",
+    "catalogItem": "Hydrangeas",
+    "source": "https://florabundance.com/flower-varieties/hydrangea/",
+    "color": "green",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/hydrangea-green.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      34,
+      9,
+      471,
+      759
+    ],
+    "stemBase": [
+      0.4805,
+      0.9883
+    ]
+  },
+  {
+    "id": "solidago",
+    "label": "Solidago",
+    "catalogItem": "Solidago",
+    "source": "https://www.jdlflowers.com/greens-and-fillers.html",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      40,
+      15,
+      472,
+      757
+    ],
+    "stemBase": [
+      0.4561,
+      0.9857
+    ],
+    "color": "yellow",
+    "file": "stems/solidago.png"
+  },
+  {
+    "id": "alstroemeria",
+    "label": "Alstroemeria",
+    "catalogItem": "Alstroemeria",
+    "source": "https://florabundance.com/flowers/alstroemeria-pink-white/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      36,
+      23,
+      479,
+      751
+    ],
+    "stemBase": [
+      0.4961,
+      0.9779
+    ],
+    "color": "pink",
+    "file": "stems/alstroemeria.png"
+  },
+  {
+    "id": "alstroemeria-white",
+    "label": "White alstroemeria",
+    "catalogItem": "Alstroemeria",
+    "source": "https://florabundance.com/flower-variety/flowers-alstroemeria/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/alstroemeria-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      64,
+      13,
+      448,
+      756
+    ],
+    "stemBase": [
+      0.4824,
+      0.9844
+    ]
+  },
+  {
+    "id": "alstroemeria-yellow",
+    "label": "Yellow alstroemeria",
+    "catalogItem": "Alstroemeria",
+    "source": "https://florabundance.com/flower-variety/flowers-alstroemeria/",
+    "color": "yellow",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/alstroemeria-yellow.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      58,
+      14,
+      434,
+      754
+    ],
+    "stemBase": [
+      0.4844,
+      0.9818
+    ]
+  },
+  {
+    "id": "alstroemeria-red",
+    "label": "Red alstroemeria",
+    "catalogItem": "Alstroemeria",
+    "source": "https://florabundance.com/flower-variety/flowers-alstroemeria/",
+    "color": "red",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/alstroemeria-red.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      34,
+      37,
+      474,
+      746
+    ],
+    "stemBase": [
+      0.4883,
+      0.9714
+    ]
+  },
+  {
+    "id": "statice",
+    "label": "Statice",
+    "catalogItem": "Statice",
+    "source": "https://idtools.org/id/cutflowers/key/Cut_Flower_Exports_of_Africa/Media/Html/Fact_sheets/Limonium.htm",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      68,
+      16,
+      445,
+      753
+    ],
+    "stemBase": [
+      0.4805,
+      0.9805
+    ],
+    "color": "purple",
+    "file": "stems/statice.png"
+  },
+  {
+    "id": "statice-white",
+    "label": "White statice",
+    "catalogItem": "Statice",
+    "source": "https://florabundance.com/flowers/statice-sinuata-white/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/statice-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      64,
+      11,
+      437,
+      755
+    ],
+    "stemBase": [
+      0.4912,
+      0.9831
+    ]
+  },
+  {
+    "id": "veronica",
+    "label": "Veronica",
+    "catalogItem": "Veronica",
+    "source": "https://florabundance.com/flowers/veronica-pink/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      123,
+      9,
+      371,
+      758
+    ],
+    "stemBase": [
+      0.4873,
+      0.987
+    ],
+    "color": "purple",
+    "file": "stems/veronica.png"
+  },
+  {
+    "id": "veronica-pink",
+    "label": "Pink veronica",
+    "catalogItem": "Veronica",
+    "source": "https://florabundance.com/flowers/veronica-pink/",
+    "color": "pink",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/veronica-pink.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      140,
+      11,
+      362,
+      759
+    ],
+    "stemBase": [
+      0.4814,
+      0.9883
+    ]
+  },
+  {
+    "id": "veronica-white",
+    "label": "White veronica",
+    "catalogItem": "Veronica",
+    "source": "https://florabundance.com/flowers/veronica-pink/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/veronica-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      148,
+      8,
+      362,
+      759
+    ],
+    "stemBase": [
+      0.4824,
+      0.9883
+    ]
+  },
+  {
+    "id": "delphinium",
+    "label": "Delphinium",
+    "catalogItem": "Delphinium",
+    "source": "https://florabundance.com/flowers/delphinium-belladonna-blue/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      146,
+      8,
+      366,
+      760
+    ],
+    "stemBase": [
+      0.4951,
+      0.9896
+    ],
+    "color": "blue",
+    "file": "stems/delphinium.png"
+  },
+  {
+    "id": "delphinium-white",
+    "label": "White delphinium",
+    "catalogItem": "Delphinium",
+    "source": "https://florabundance.com/flowers/delphinium-belladonna-blue/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/delphinium-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      156,
+      8,
+      345,
+      759
+    ],
+    "stemBase": [
+      0.4912,
+      0.9883
+    ]
+  },
+  {
+    "id": "delphinium-lavender",
+    "label": "Lavender delphinium",
+    "catalogItem": "Delphinium",
+    "source": "https://florabundance.com/flowers/delphinium-belladonna-blue/",
+    "color": "lavender",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/delphinium-lavender.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      173,
+      7,
+      325,
+      762
+    ],
+    "stemBase": [
+      0.4814,
+      0.9922
+    ]
+  },
+  {
+    "id": "garden-rose",
+    "label": "Garden Roses",
+    "catalogItem": "Garden Roses",
+    "source": "https://www.alexandrafarms.com/garden-roses/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      39,
+      4,
+      463,
+      758
+    ],
+    "stemBase": [
+      0.4658,
+      0.987
+    ],
+    "color": "blush",
+    "file": "stems/garden-rose.png"
+  },
+  {
+    "id": "garden-rose-white",
+    "label": "White garden rose",
+    "catalogItem": "Garden Roses",
+    "source": "https://www.alexandrafarms.com/garden-roses/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/garden-rose-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      66,
+      28,
+      443,
+      754
+    ],
+    "stemBase": [
+      0.4814,
+      0.9818
+    ]
+  },
+  {
+    "id": "garden-rose-peach",
+    "label": "Peach garden rose",
+    "catalogItem": "Garden Roses",
+    "source": "https://www.alexandrafarms.com/garden-roses/",
+    "color": "peach",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/garden-rose-peach.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      72,
+      13,
+      445,
+      757
+    ],
+    "stemBase": [
+      0.4775,
+      0.9857
+    ]
+  },
+  {
+    "id": "garden-spray-rose",
+    "label": "Garden Spray Roses",
+    "catalogItem": "Garden Spray Roses",
+    "source": "https://www.alexandrafarms.com/garden-roses/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      59,
+      28,
+      436,
+      754
+    ],
+    "stemBase": [
+      0.4824,
+      0.9818
+    ],
+    "color": "pink",
+    "file": "stems/garden-spray-rose.png"
+  },
+  {
+    "id": "garden-spray-rose-white",
+    "label": "White garden spray rose",
+    "catalogItem": "Garden Spray Roses",
+    "source": "https://www.alexandrafarms.com/varieties/blanche-spr/",
+    "color": "white",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/garden-spray-rose-white.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      84,
+      14,
+      414,
+      757
+    ],
+    "stemBase": [
+      0.4893,
+      0.9857
+    ]
+  },
+  {
+    "id": "julieta-scented-rose",
+    "label": "Julieta Sented Roses",
+    "catalogItem": "Julieta Sented Roses",
+    "source": "https://www.teojooguan.com/shop/julieta-rose/",
+    "provenance": "generated representative based on horticultural references",
+    "status": "representative",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      66,
+      25,
+      416,
+      751
+    ],
+    "stemBase": [
+      0.4824,
+      0.9779
+    ],
+    "color": "blush",
+    "file": "stems/julieta-scented-rose.png"
+  },
+  {
+    "id": "david-austin-rose",
+    "label": "David Austin Roses",
+    "catalogItem": "David Austin Roses",
+    "source": "https://www.alexandrafarms.com/varieties/juliet/",
+    "provenance": "generated representative based on horticultural references",
+    "status": "representative",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      45,
+      13,
+      462,
+      758
+    ],
+    "stemBase": [
+      0.4668,
+      0.987
+    ],
+    "color": "peach",
+    "file": "stems/david-austin-rose.png"
+  },
+  {
+    "id": "gerbera",
+    "label": "Ivory gerbera",
+    "source": "18281107306291350.jpg",
+    "catalogItem": "Gerbera",
+    "provenance": "generated from Bloomfields archive photo",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      50,
+      22,
+      454,
+      751
+    ],
+    "stemBase": [
+      0.498,
+      0.9779
+    ],
+    "color": "ivory",
+    "file": "stems/gerbera.png"
+  },
+  {
+    "id": "gerbera-pink",
+    "label": "Pink gerbera",
+    "catalogItem": "Gerbera",
+    "source": "https://florabundance.com/flower-varieties/gerbera-daisies/",
+    "color": "pink",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/gerbera-pink.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      82,
+      14,
+      427,
+      756
+    ],
+    "stemBase": [
+      0.4893,
+      0.9844
+    ]
+  },
+  {
+    "id": "gerbera-yellow",
+    "label": "Yellow gerbera",
+    "catalogItem": "Gerbera",
+    "source": "https://florabundance.com/flower-varieties/gerbera-daisies/",
+    "color": "yellow",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/gerbera-yellow.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      83,
+      25,
+      425,
+      754
+    ],
+    "stemBase": [
+      0.4873,
+      0.9818
+    ]
+  },
+  {
+    "id": "gerbera-orange",
+    "label": "Orange gerbera",
+    "catalogItem": "Gerbera",
+    "source": "https://florabundance.com/flower-varieties/gerbera-daisies/",
+    "color": "orange",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/gerbera-orange.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      97,
+      6,
+      415,
+      760
+    ],
+    "stemBase": [
+      0.4814,
+      0.9896
+    ]
+  },
+  {
+    "id": "gerbera-red",
+    "label": "Red gerbera",
+    "catalogItem": "Gerbera",
+    "source": "https://florabundance.com/flower-varieties/gerbera-daisies/",
+    "color": "red",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/gerbera-red.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      92,
+      17,
+      419,
+      754
+    ],
+    "stemBase": [
+      0.4873,
+      0.9818
+    ]
+  },
+  {
+    "id": "sunflower",
+    "label": "Sunflower",
+    "catalogItem": "Sunflower",
+    "source": "https://cutflowers.ces.ncsu.edu/helianthus-sunflower-cultivar-production-trials/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      95,
+      17,
+      419,
+      753
+    ],
+    "stemBase": [
+      0.4766,
+      0.9805
+    ],
+    "color": "yellow",
+    "file": "stems/sunflower.png"
+  },
+  {
+    "id": "lepidium",
+    "label": "Lepidium",
+    "catalogItem": "Lepidium",
+    "source": "https://www.danzigeronline.com/catalog/cut_flowers_catalog/green-dragon/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      83,
+      11,
+      429,
+      756
+    ],
+    "stemBase": [
+      0.4951,
+      0.9844
+    ],
+    "color": "green",
+    "file": "stems/lepidium.png"
+  },
+  {
+    "id": "limonium",
+    "label": "Limonium",
+    "catalogItem": "Limonium",
+    "source": "https://growerdirect.com/limonium-2/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      31,
+      9,
+      481,
+      758
+    ],
+    "stemBase": [
+      0.4805,
+      0.987
+    ],
+    "color": "lavender",
+    "file": "stems/limonium.png"
+  },
+  {
+    "id": "limonium-pink",
+    "label": "Pink limonium",
+    "catalogItem": "Limonium",
+    "source": "https://www.danzigeronline.com/series_cut_flowers/safora/",
+    "color": "pink",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/limonium-pink.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      44,
+      8,
+      447,
+      759
+    ],
+    "stemBase": [
+      0.498,
+      0.9883
+    ]
+  },
+  {
+    "id": "lisianthus",
+    "label": "Lisianthus",
+    "catalogItem": "Lisianthus",
+    "source": "https://florabundance.com/flower-varieties/lisianthus/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      84,
+      20,
+      414,
+      751
+    ],
+    "stemBase": [
+      0.4785,
+      0.9779
+    ],
+    "color": "white",
+    "file": "stems/lisianthus.png"
+  },
+  {
+    "id": "lisianthus-pink",
+    "label": "Pink lisianthus",
+    "catalogItem": "Lisianthus",
+    "source": "https://florabundance.com/flower-variety/flowers-lisianthus/",
+    "color": "pink",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/lisianthus-pink.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      128,
+      7,
+      367,
+      760
+    ],
+    "stemBase": [
+      0.4834,
+      0.9896
+    ]
+  },
+  {
+    "id": "lisianthus-purple",
+    "label": "Purple lisianthus",
+    "catalogItem": "Lisianthus",
+    "source": "https://florabundance.com/flower-variety/flowers-lisianthus/",
+    "color": "purple",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/lisianthus-purple.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      117,
+      6,
+      391,
+      757
+    ],
+    "stemBase": [
+      0.4814,
+      0.9857
+    ]
+  },
+  {
+    "id": "lisianthus-bicolor",
+    "label": "Bicolor lisianthus",
+    "catalogItem": "Lisianthus",
+    "source": "https://florabundance.com/flower-variety/flowers-lisianthus/",
+    "color": "bicolor",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/lisianthus-bicolor.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      127,
+      14,
+      383,
+      755
+    ],
+    "stemBase": [
+      0.4697,
+      0.9831
+    ]
+  },
+  {
+    "id": "rosemary",
+    "label": "Rosemary",
+    "catalogItem": "Rosemary",
+    "source": "https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      47,
+      6,
+      469,
+      757
+    ],
+    "stemBase": [
+      0.4844,
+      0.9857
+    ],
+    "color": "green",
+    "file": "stems/rosemary.png"
+  },
+  {
+    "id": "orchid",
+    "label": "White dendrobium orchid",
+    "catalogItem": "Orchids",
+    "source": "https://flowerpalace.sa/en/flower-guide/dendrobium-orchid",
+    "provenance": "generated representative based on horticultural references",
+    "status": "representative",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      87,
+      0,
+      397,
+      751
+    ],
+    "stemBase": [
+      0.4893,
+      0.9779
+    ],
+    "color": "white",
+    "file": "stems/orchid.png"
+  },
+  {
+    "id": "orchid-purple",
+    "label": "Purple dendrobium orchid",
+    "catalogItem": "Orchids",
+    "source": "https://florabundance.com/flower-varieties/orchids/",
+    "color": "purple",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/orchid-purple.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      69,
+      7,
+      416,
+      761
+    ],
+    "stemBase": [
+      0.4824,
+      0.9909
+    ]
+  },
+  {
+    "id": "orchid-pink",
+    "label": "Pink dendrobium orchid",
+    "catalogItem": "Orchids",
+    "source": "https://florabundance.com/flower-varieties/orchids/",
+    "color": "pink",
+    "provenance": "generated color variant from the Bloomfields archive palette",
+    "type": "stems",
+    "file": "stems/orchid-pink.png",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      131,
+      6,
+      370,
+      756
+    ],
+    "stemBase": [
+      0.4932,
+      0.9844
+    ]
+  },
+  {
+    "id": "ammi-visnaga",
+    "label": "Ammi Visnaga",
+    "catalogItem": "Ammi Visnaga",
+    "source": "https://www.johnnyseeds.com/flowers/ammi-false-queen-annes-lace/green-mist-ammi-seed-1758.26.html",
+    "provenance": "generated representative based on horticultural references",
+    "type": "stems",
+    "width": 512,
+    "height": 768,
+    "visibleBounds": [
+      69,
+      15,
+      437,
+      753
+    ],
+    "stemBase": [
+      0.4766,
+      0.9805
+    ],
+    "color": "ivory",
+    "file": "stems/ammi-visnaga.png"
+  },
+  {
+    "id": "wrap-barbie-deluxe",
+    "source": "18596587603067849.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "Barbie Deluxe",
+    "type": "wraps",
+    "width": 631,
+    "height": 768,
+    "visibleBounds": [
+      16,
+      10,
+      615,
+      762
+    ],
+    "file": "wraps/wrap-barbie-deluxe.png"
+  },
+  {
+    "id": "wrap-regular",
+    "source": "18618462967033883.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "Regular lilac",
+    "type": "wraps",
+    "width": 768,
+    "height": 702,
+    "visibleBounds": [
+      97,
+      54,
+      670,
+      672
+    ],
+    "file": "wraps/wrap-regular.png"
+  },
+  {
+    "id": "wrap-black-white-trim",
+    "source": "18150331111556840.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "Black with white trim",
+    "type": "wraps",
+    "width": 576,
+    "height": 768,
+    "visibleBounds": [
+      6,
+      34,
+      569,
+      760
+    ],
+    "file": "wraps/wrap-black-white-trim.png"
+  },
+  {
+    "id": "wrap-pink-gold-trim",
+    "source": "18143089285671536.jpg",
+    "provenance": "generated reconstruction from Bloomfield photo",
+    "label": "Pink with gold trim",
+    "type": "wraps",
+    "width": 768,
+    "height": 739,
+    "visibleBounds": [
+      6,
+      6,
+      761,
+      735
+    ],
+    "file": "wraps/wrap-pink-gold-trim.png"
+  },
+  {
+    "id": "wrap-pearl-concept",
+    "source": "18383661601238303.jpg",
+    "provenance": "generated concept informed by Bloomfield photo",
+    "label": "Pearl concept",
+    "status": "concept",
+    "type": "wraps",
+    "width": 702,
+    "height": 768,
+    "visibleBounds": [
+      19,
+      43,
+      684,
+      745
+    ],
+    "file": "wraps/wrap-pearl-concept.png"
+  }
+]
