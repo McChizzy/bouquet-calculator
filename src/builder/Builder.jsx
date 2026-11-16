@@ -120,7 +120,12 @@ export function Builder() {
   // flowers together) keeps that illusion instead of cramming more flowers
   // into a fixed-size wrap, which is what caused new additions to just
   // cover up earlier ones.
-  const compositionScale = Math.min(1.5, Math.max(0.75, 0.75 + totalStemCount * 0.025))
+  // The wrap image itself only fills 78% of the canvas at rest (see
+  // WRAP_DISPLAY_SCALE in builder-data/ingredients.js) specifically so this
+  // can grow into real headroom — the 1.25 cap keeps the composition from
+  // reaching past ~97% of the frame even at a large stem count, instead of
+  // overflowing it like the previous 1.5 cap did.
+  const compositionScale = Math.min(1.25, Math.max(0.85, 0.85 + totalStemCount * 0.011))
 
   const priceSummary = useMemo(() => {
     let stemsTotal = 0
@@ -130,7 +135,9 @@ export function Builder() {
       const { unitPrice } = resolveUnitPrice({ item: found.priceItem, city })
       stemsTotal += unitPrice * count
     }
-    const wrapFee = PLACEHOLDER_WRAP_FEE
+    // No wrap fee until there's actually a bouquet — otherwise the total
+    // shows a price with nothing selected, which reads as a bug.
+    const wrapFee = stemsTotal > 0 ? PLACEHOLDER_WRAP_FEE : 0
     return { stemsTotal, wrapFee, total: stemsTotal + wrapFee }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stemCounts, city])
@@ -138,6 +145,7 @@ export function Builder() {
   return (
     <div className="builder-page">
       <header className="builder-header">
+        <a href="/index.html" className="muted small">← Back to calculator</a>
         <h1>Build your bouquet</h1>
         <p className="muted">Sample estimate — Bloomfield Flowers, test page.</p>
         <label className="builder-city-select">

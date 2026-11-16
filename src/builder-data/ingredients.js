@@ -85,40 +85,57 @@ function buildStemCategories() {
 
 export const { categories: stemCategories, unmatchedCategories } = buildStemCategories()
 
+// The wrap image itself only occupies this fraction of the canvas, centered
+// (see .builder-wrap-image in builder.css) — the rest is headroom so the
+// whole composition can scale up as stems are added without overflowing the
+// frame. `bloomZone` values below are eyeballed as a fraction of the WRAP
+// ITSELF (as if it filled the canvas), then remapped to real canvas
+// fractions here, so the eyeballing doesn't have to account for the margin.
+const WRAP_DISPLAY_SCALE = 0.78
+
+function toCanvasBloomZone({ cx, cy, rx, ry }) {
+  return {
+    cx: 0.5 + (cx - 0.5) * WRAP_DISPLAY_SCALE,
+    cy: 0.5 + (cy - 0.5) * WRAP_DISPLAY_SCALE,
+    rx: rx * WRAP_DISPLAY_SCALE,
+    ry: ry * WRAP_DISPLAY_SCALE,
+  }
+}
+
 // `bloomZone` is the open paper "pocket" each wrap's flowers should scatter
 // within — eyeballed per wrap image, not the same for all of them since the
 // fold heights differ. cx/cy is the zone center, rx/ry the half-width/height,
-// all as a fraction of the preview canvas.
+// all as a fraction of the wrap image (see toCanvasBloomZone above).
 export const wraps = [
   {
     id: 'wrap-regular',
     label: 'Classic paper wrap',
     image: '/bouquet-builder/wraps/wrap-regular.png',
-    bloomZone: { cx: 0.5, cy: 0.33, rx: 0.24, ry: 0.13 },
+    bloomZone: toCanvasBloomZone({ cx: 0.5, cy: 0.33, rx: 0.24, ry: 0.13 }),
   },
   {
     id: 'wrap-pearl-concept',
     label: 'Pearl trim tulle',
     image: '/bouquet-builder/wraps/wrap-pearl-concept.png',
-    bloomZone: { cx: 0.5, cy: 0.3, rx: 0.3, ry: 0.16 },
+    bloomZone: toCanvasBloomZone({ cx: 0.5, cy: 0.3, rx: 0.3, ry: 0.16 }),
   },
   {
     id: 'wrap-pink-gold-trim',
     label: 'Pink & gold trim',
     image: '/bouquet-builder/wraps/wrap-pink-gold-trim.png',
-    bloomZone: { cx: 0.5, cy: 0.4, rx: 0.24, ry: 0.13 },
+    bloomZone: toCanvasBloomZone({ cx: 0.5, cy: 0.4, rx: 0.24, ry: 0.13 }),
   },
   {
     id: 'wrap-black-white-trim',
     label: 'Black & white trim',
     image: '/bouquet-builder/wraps/wrap-black-white-trim.png',
-    bloomZone: { cx: 0.5, cy: 0.35, rx: 0.26, ry: 0.14 },
+    bloomZone: toCanvasBloomZone({ cx: 0.5, cy: 0.35, rx: 0.26, ry: 0.14 }),
   },
   {
     id: 'wrap-barbie-deluxe',
     label: 'Barbie deluxe',
     image: '/bouquet-builder/wraps/wrap-barbie-deluxe.png',
-    bloomZone: { cx: 0.48, cy: 0.35, rx: 0.27, ry: 0.14 },
+    bloomZone: toCanvasBloomZone({ cx: 0.48, cy: 0.35, rx: 0.27, ry: 0.14 }),
   },
 ]
 

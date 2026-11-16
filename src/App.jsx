@@ -1476,6 +1476,9 @@ function App() {
             <p className="eyebrow">Internal MVP</p>
             <h1>Bloomfield bouquet calculator</h1>
             <p className="muted">Catalogue and custom quoting, centered on Lagos, Abuja, and PH pricing with Bloomfield sheet-backed custom flower rates.</p>
+            <a href="/builder.html" className="secondary-button" style={{ display: 'inline-block', marginTop: '8px' }}>
+              Try the bouquet builder (test) →
+            </a>
           </div>
 
           <div className="stack-gap compact" style={{ alignItems: 'flex-end' }}>
