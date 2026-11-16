@@ -5,7 +5,7 @@ import { stemCategories, unmatchedCategories, wraps, PLACEHOLDER_WRAP_FEE } from
 
 const { cities } = pricingCatalog
 
-const STEM_DISPLAY_WIDTH = 95
+const STEM_DISPLAY_WIDTH = 110
 const GOLDEN_ANGLE_DEG = 137.50776
 // All these stem cutouts are "2:3 portrait, isolated upright flower, head at
 // top" (see builder-data/generation-prompts.json) — this is where the bloom
@@ -13,6 +13,12 @@ const GOLDEN_ANGLE_DEG = 137.50776
 // bloomZone, rather than the stem's cut-end (`stemBase`), which is what was
 // bunching everything up at the tie point before.
 const HEAD_Y_FRACTION = 0.14
+// A real finished bouquet shows mostly bloom, with stems trimmed short and
+// tucked into the wrap — these source photos are full-length stems, so we
+// crop each one down to its top portion (head + a short visible stem) and
+// hide the rest, instead of shrinking the whole photo (which would shrink
+// the bloom too).
+const STEM_VISIBLE_FRACTION = 0.4
 
 // Deterministic jitter so repeat instances of the same stem don't render
 // perfectly identical, without needing real randomness (keeps re-renders stable).
@@ -47,22 +53,24 @@ function PreviewStem({ stem, index, total, bloomZone }) {
   // Stems nearer the center of the cluster render in front, like a real
   // hand-tied bouquet where the center blooms sit proud of the outer ring.
   const zIndex = 10 + Math.round((1 - radiusFraction) * 40)
+  const visibleHeight = height * STEM_VISIBLE_FRACTION
 
   return (
-    <img
-      src={stem.image}
-      alt={stem.label}
+    <div
       style={{
         position: 'absolute',
         left,
         top,
         width,
-        height,
-        transformOrigin: `${headXOnStem * 100}% ${HEAD_Y_FRACTION * 100}%`,
+        height: visibleHeight,
+        overflow: 'hidden',
+        transformOrigin: `${headXOnStem * 100}% ${(HEAD_Y_FRACTION / STEM_VISIBLE_FRACTION) * 100}%`,
         transform: `rotate(${rotation}deg)`,
         zIndex,
       }}
-    />
+    >
+      <img src={stem.image} alt={stem.label} style={{ width, height, display: 'block' }} />
+    </div>
   )
 }
 
@@ -107,6 +115,12 @@ export function Builder() {
   }, [stemCounts])
 
   const totalStemCount = placedStems.length
+  // A real bouquet physically gets bigger as you add stems — the wrap has
+  // to open wider to hold them. Scaling the whole composition (wrap +
+  // flowers together) keeps that illusion instead of cramming more flowers
+  // into a fixed-size wrap, which is what caused new additions to just
+  // cover up earlier ones.
+  const compositionScale = Math.min(1.5, Math.max(0.75, 0.75 + totalStemCount * 0.025))
 
   const priceSummary = useMemo(() => {
     let stemsTotal = 0
@@ -140,16 +154,18 @@ export function Builder() {
         <div className="builder-preview-column">
           <section className="builder-preview-card">
             <div className="builder-preview-canvas">
-              <img src={wrap.image} alt={wrap.label} className="builder-wrap-image" />
-              {placedStems.map((p, i) => (
-                <PreviewStem
-                  key={p.instanceKey}
-                  stem={p.stem}
-                  index={i}
-                  total={totalStemCount}
-                  bloomZone={wrap.bloomZone}
-                />
-              ))}
+              <div className="builder-composition" style={{ transform: `scale(${compositionScale})` }}>
+                <img src={wrap.image} alt={wrap.label} className="builder-wrap-image" />
+                {placedStems.map((p, i) => (
+                  <PreviewStem
+                    key={p.instanceKey}
+                    stem={p.stem}
+                    index={i}
+                    total={totalStemCount}
+                    bloomZone={wrap.bloomZone}
+                  />
+                ))}
+              </div>
             </div>
           </section>
 

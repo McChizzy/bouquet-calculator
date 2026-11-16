@@ -94,31 +94,31 @@ export const wraps = [
     id: 'wrap-regular',
     label: 'Classic paper wrap',
     image: '/bouquet-builder/wraps/wrap-regular.png',
-    bloomZone: { cx: 0.5, cy: 0.42, rx: 0.22, ry: 0.11 },
+    bloomZone: { cx: 0.5, cy: 0.33, rx: 0.24, ry: 0.13 },
   },
   {
     id: 'wrap-pearl-concept',
     label: 'Pearl trim tulle',
     image: '/bouquet-builder/wraps/wrap-pearl-concept.png',
-    bloomZone: { cx: 0.5, cy: 0.4, rx: 0.28, ry: 0.15 },
+    bloomZone: { cx: 0.5, cy: 0.3, rx: 0.3, ry: 0.16 },
   },
   {
     id: 'wrap-pink-gold-trim',
     label: 'Pink & gold trim',
     image: '/bouquet-builder/wraps/wrap-pink-gold-trim.png',
-    bloomZone: { cx: 0.5, cy: 0.5, rx: 0.22, ry: 0.12 },
+    bloomZone: { cx: 0.5, cy: 0.4, rx: 0.24, ry: 0.13 },
   },
   {
     id: 'wrap-black-white-trim',
     label: 'Black & white trim',
     image: '/bouquet-builder/wraps/wrap-black-white-trim.png',
-    bloomZone: { cx: 0.5, cy: 0.45, rx: 0.25, ry: 0.13 },
+    bloomZone: { cx: 0.5, cy: 0.35, rx: 0.26, ry: 0.14 },
   },
   {
     id: 'wrap-barbie-deluxe',
     label: 'Barbie deluxe',
     image: '/bouquet-builder/wraps/wrap-barbie-deluxe.png',
-    bloomZone: { cx: 0.48, cy: 0.45, rx: 0.26, ry: 0.13 },
+    bloomZone: { cx: 0.48, cy: 0.35, rx: 0.27, ry: 0.14 },
   },
 ]
 
