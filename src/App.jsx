@@ -1789,6 +1789,43 @@ function App() {
                     </div>
                   )
                 })}
+
+                {manualInvoiceItems.map((item) => (
+                  <div key={item.id} className="stem-row stem-card addon-row">
+                    <div className="stem-copy">
+                      <strong>{item.label}</strong>
+                      <p className="muted small">Add-on item • added to the invoice total</p>
+                    </div>
+                    <div className="stem-controls addon-controls">
+                      <strong className="addon-amount">{formatCurrency(item.amount)}</strong>
+                      <button type="button" className="secondary-button compact-button" onClick={() => removeManualInvoiceItem(item.id)}>Remove</button>
+                    </div>
+                  </div>
+                ))}
+
+                <div className="stem-row stem-card addon-row addon-add-row">
+                  <div className="stem-copy">
+                    <strong>Add-on item</strong>
+                    <p className="muted small">Wine, chocolate, vase, etc. Added to the invoice total.</p>
+                  </div>
+                  <div className="stem-controls addon-controls addon-add-controls">
+                    <input
+                      type="text"
+                      value={manualItemDraftLabel}
+                      onChange={(event) => setManualItemDraftLabel(event.target.value)}
+                      placeholder="Item name"
+                    />
+                    <input
+                      type="number"
+                      min="0"
+                      step="1"
+                      value={manualItemDraftAmount}
+                      onChange={(event) => setManualItemDraftAmount(event.target.value)}
+                      placeholder="Amount"
+                    />
+                    <button type="button" className="secondary-button compact-button" onClick={addManualInvoiceItem}>Add item</button>
+                  </div>
+                </div>
               </div>
             </section>
           )}
@@ -2183,40 +2220,13 @@ function App() {
                     {invoiceLineItems.map((item, index) => (
                       <div
                         key={item.id || `invoice-${item.label}-${item.detail}-${index}`}
-                        className={item.id ? 'invoice-grid-row has-action' : 'invoice-grid-row'}
+                        className="invoice-grid-row"
                       >
                         <strong>{item.label}</strong>
                         <p className="muted small">{item.detail}</p>
                         <strong className="invoice-amount-cell">{formatCurrency(item.amount)}</strong>
-                        {item.id && (
-                          <button
-                            type="button"
-                            className="invoice-remove-button"
-                            data-html2canvas-ignore="true"
-                            onClick={() => removeManualInvoiceItem(item.id)}
-                          >
-                            Remove
-                          </button>
-                        )}
                       </div>
                     ))}
-                  </div>
-                  <div className="invoice-add-item-row" data-html2canvas-ignore="true">
-                    <input
-                      type="text"
-                      value={manualItemDraftLabel}
-                      onChange={(event) => setManualItemDraftLabel(event.target.value)}
-                      placeholder="Add-on item (e.g. Wine, chocolate, vase)"
-                    />
-                    <input
-                      type="number"
-                      min="0"
-                      step="1"
-                      value={manualItemDraftAmount}
-                      onChange={(event) => setManualItemDraftAmount(event.target.value)}
-                      placeholder="Amount"
-                    />
-                    <button type="button" className="secondary-button" onClick={addManualInvoiceItem}>Add item</button>
                   </div>
                 </div>
 
