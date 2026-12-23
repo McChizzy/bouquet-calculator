@@ -851,6 +851,40 @@ label span,
   text-align: right;
 }
 
+.invoice-grid-row.has-action {
+  grid-template-columns: 1.3fr 1.4fr 0.8fr auto;
+}
+
+.invoice-remove-button {
+  justify-self: end;
+  border: none;
+  background: transparent;
+  color: #9d174d;
+  font-weight: 600;
+  font-size: 0.78rem;
+  cursor: pointer;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.invoice-remove-button:hover {
+  background: #fde7f0;
+}
+
+.invoice-add-item-row {
+  display: grid;
+  grid-template-columns: 1.3fr 1.4fr 0.8fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px 12px;
+  border-top: 1px dashed #f0d8e2;
+  margin-top: 4px;
+}
+
+.invoice-add-item-row input {
+  width: 100%;
+}
+
 .invoice-summary-grid {
   display: grid;
   grid-template-columns: 1fr 0.8fr;
@@ -902,6 +936,11 @@ label span,
   .invoice-grid-row {
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+
+  .invoice-add-item-row,
+  .invoice-remove-button {
+    display: none;
   }
 }
 
@@ -962,7 +1001,8 @@ label span,
 
   .invoice-table-head,
   .invoice-grid-row,
-  .invoice-summary-grid {
+  .invoice-summary-grid,
+  .invoice-add-item-row {
     grid-template-columns: 1fr;
   }
 

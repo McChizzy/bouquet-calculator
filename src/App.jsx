@@ -79,6 +79,10 @@ function createQuoteId() {
   return `BFF-${Math.random().toString(36).slice(2, 6).toUpperCase()}-${Date.now().toString().slice(-4)}`
 }
 
+function createManualItemId() {
+  return `addon-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`
+}
+
 function getValidityNote(validityPreset, customValidityNote) {
   if (validityPreset === 'custom') {
     return customValidityNote.trim() || 'Validity note pending confirmation.'
@@ -522,6 +526,9 @@ function App() {
   const [saleSyncFeedback, setSaleSyncFeedback] = useState('')
   const [isSavingSaleRecord, setIsSavingSaleRecord] = useState(false)
   const [isGeneratingPdf, setIsGeneratingPdf] = useState(false)
+  const [manualInvoiceItems, setManualInvoiceItems] = useState([])
+  const [manualItemDraftLabel, setManualItemDraftLabel] = useState('')
+  const [manualItemDraftAmount, setManualItemDraftAmount] = useState('')
   const invoiceDocumentRef = useRef(null)
   const quoteSummaryRef = useRef(null)
 
@@ -593,10 +600,22 @@ function App() {
   const companyInstagram = DEFAULT_COMPANY_PROFILE.companyInstagram
   const companyLocation = companyProfile.companyLocation || ''
   const validityNote = getValidityNote(validityPreset, customValidityNote)
-  const invoiceLineItems = useMemo(
-    () => getInvoiceLineItems({ quoteType, selectedCatalog, customSelections, invoiceSubtotal }),
-    [customSelections, invoiceSubtotal, quoteType, selectedCatalog],
+  const manualInvoiceItemsTotal = useMemo(
+    () => manualInvoiceItems.reduce((sum, item) => sum + (Number(item.amount) || 0), 0),
+    [manualInvoiceItems],
   )
+  const invoiceLineItems = useMemo(() => {
+    const bouquetLineItems = getInvoiceLineItems({ quoteType, selectedCatalog, customSelections, invoiceSubtotal })
+    const addOnLineItems = manualInvoiceItems.map((item) => ({
+      id: item.id,
+      label: item.label,
+      detail: 'Add-on',
+      amount: Number(item.amount) || 0,
+    }))
+    return [...bouquetLineItems, ...addOnLineItems]
+  }, [customSelections, invoiceSubtotal, manualInvoiceItems, quoteType, selectedCatalog])
+  const invoiceDisplaySubtotal = invoiceSubtotal + manualInvoiceItemsTotal
+  const invoiceEffectiveTotal = effectiveTotal + manualInvoiceItemsTotal
   const selectedCustomItems = customSelections.filter((entry) => entry.count > 0)
   const unavailableCustomItems = customSelections.filter((entry) => !entry.component.prices?.[city])
 
@@ -838,13 +857,13 @@ function App() {
     occasion,
     productLabel,
     invoiceLineItems,
-    invoiceSubtotal,
+    invoiceSubtotal: invoiceDisplaySubtotal,
     invoiceAdjustments,
-    effectiveTotal,
+    effectiveTotal: invoiceEffectiveTotal,
     companyPhone,
     companyInstagram,
     companyLocation,
-  }), [companyInstagram, companyLocation, companyPhone, customerName, effectiveTotal, invoiceAdjustments, invoiceDateLabel, invoiceLineItems, invoiceNumber, invoiceSubtotal, occasion, productLabel, recipientName])
+  }), [companyInstagram, companyLocation, companyPhone, customerName, invoiceEffectiveTotal, invoiceAdjustments, invoiceDateLabel, invoiceLineItems, invoiceNumber, invoiceDisplaySubtotal, occasion, productLabel, recipientName])
 
   const wholesaleQuoteText = useMemo(() => {
     const now = new Date()
@@ -1165,6 +1184,7 @@ function App() {
       manualOverrideEnabled,
       manualOverrideTotal,
       manualOverrideReason,
+      manualInvoiceItems,
       customSelections: customSelections.map((entry) => ({
         componentId: entry.component.id,
         count: entry.count,
@@ -1219,9 +1239,10 @@ function App() {
       recipientName,
       city,
       productLabel,
-      total: effectiveTotal,
+      total: invoiceEffectiveTotal,
       html: invoiceMarkup,
       companyProfile,
+      manualInvoiceItems,
       pdfReady: true,
     }
 
@@ -1328,6 +1349,7 @@ function App() {
     setManualOverrideEnabled(Boolean(savedQuote.manualOverrideEnabled))
     setManualOverrideTotal(savedQuote.manualOverrideTotal || '')
     setManualOverrideReason(savedQuote.manualOverrideReason || '')
+    setManualInvoiceItems(Array.isArray(savedQuote.manualInvoiceItems) ? savedQuote.manualInvoiceItems : [])
     setCustomSelections(
       createEmptyCustomSelections(components).map((entry) => {
         const nextCount = savedCounts.get(entry.component.id) || 0
@@ -1385,6 +1407,29 @@ function App() {
     setCustomSelections((current) => current.map((entry) => ({ ...entry, count: 0, inputValue: '' })))
   }
 
+  function addManualInvoiceItem() {
+    const label = manualItemDraftLabel.trim()
+    const amount = Number(manualItemDraftAmount)
+
+    if (!label) {
+      window.alert('Add a name for the item (e.g. Wine, chocolate, vase).')
+      return
+    }
+
+    if (!Number.isFinite(amount) || amount < 0) {
+      window.alert('Add a valid amount for the item.')
+      return
+    }
+
+    setManualInvoiceItems((current) => [...current, { id: createManualItemId(), label, amount }])
+    setManualItemDraftLabel('')
+    setManualItemDraftAmount('')
+  }
+
+  function removeManualInvoiceItem(id) {
+    setManualInvoiceItems((current) => current.filter((item) => item.id !== id))
+  }
+
   function updateCompanyProfile(field, value) {
     setCompanyProfile((current) => ({
       ...current,
@@ -1415,6 +1460,9 @@ function App() {
     setManualOverrideEnabled(false)
     setManualOverrideTotal('')
     setManualOverrideReason('')
+    setManualInvoiceItems([])
+    setManualItemDraftLabel('')
+    setManualItemDraftAmount('')
     setCustomSelections(createEmptyCustomSelections(components))
   }
 
@@ -2132,13 +2180,43 @@ function App() {
                     <span>Amount</span>
                   </div>
                   <div className="stack-gap compact">
-                    {invoiceLineItems.map((item) => (
-                      <div key={`invoice-${item.label}-${item.detail}`} className="invoice-grid-row">
+                    {invoiceLineItems.map((item, index) => (
+                      <div
+                        key={item.id || `invoice-${item.label}-${item.detail}-${index}`}
+                        className={item.id ? 'invoice-grid-row has-action' : 'invoice-grid-row'}
+                      >
                         <strong>{item.label}</strong>
                         <p className="muted small">{item.detail}</p>
                         <strong className="invoice-amount-cell">{formatCurrency(item.amount)}</strong>
+                        {item.id && (
+                          <button
+                            type="button"
+                            className="invoice-remove-button"
+                            data-html2canvas-ignore="true"
+                            onClick={() => removeManualInvoiceItem(item.id)}
+                          >
+                            Remove
+                          </button>
+                        )}
                       </div>
                     ))}
+                  </div>
+                  <div className="invoice-add-item-row" data-html2canvas-ignore="true">
+                    <input
+                      type="text"
+                      value={manualItemDraftLabel}
+                      onChange={(event) => setManualItemDraftLabel(event.target.value)}
+                      placeholder="Add-on item (e.g. Wine, chocolate, vase)"
+                    />
+                    <input
+                      type="number"
+                      min="0"
+                      step="1"
+                      value={manualItemDraftAmount}
+                      onChange={(event) => setManualItemDraftAmount(event.target.value)}
+                      placeholder="Amount"
+                    />
+                    <button type="button" className="secondary-button" onClick={addManualInvoiceItem}>Add item</button>
                   </div>
                 </div>
 
@@ -2152,7 +2230,7 @@ function App() {
                     </div>
                   </div>
                   <div className="invoice-totals-card">
-                    <div className="summary-row"><span>Subtotal</span><strong>{formatCurrency(invoiceSubtotal)}</strong></div>
+                    <div className="summary-row"><span>Subtotal</span><strong>{formatCurrency(invoiceDisplaySubtotal)}</strong></div>
                     {invoiceAdjustments.map((item) => (
                       <div key={`invoice-total-${item.label}`} className="summary-row">
                         <span>{item.label}</span>
@@ -2161,7 +2239,7 @@ function App() {
                     ))}
                     <div className="summary-row invoice-total-row">
                       <span>Total</span>
-                      <strong>{formatCurrency(effectiveTotal)}</strong>
+                      <strong>{formatCurrency(invoiceEffectiveTotal)}</strong>
                     </div>
                   </div>
                 </div>
